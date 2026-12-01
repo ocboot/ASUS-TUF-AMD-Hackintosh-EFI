@@ -1,0 +1,36 @@
+{
+  "repo": "ASUS-TUF-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "ASUS TUF AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS TUF AMD (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "asus",
+    "tuf"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/ASUS/TUF/TUF Gaming 天选 A15 FA506QM II",
+      "slug": "asus-tuf-a15-fa506ii-qm-efi",
+      "title_en": "ASUS TUF Gaming 1&2 A15 FA506II QM",
+      "folder": "ASUS-TUF-Gaming-1-2-A15-FA506II-QM",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/ASUS/TUF/飞行堡垒_FX505DD_FX95DD",
+      "slug": "asus-tuf-amd-fx505dd-fx95dd-efi",
+      "title_en": "ASUS TUF Gaming AMD FX505DD FX95DD",
+      "folder": "ASUS-TUF-Gaming-AMD-FX505DD-FX95DD",
+      "version": "1.0.8"
+    }
+  ]
+}
