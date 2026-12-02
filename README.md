@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **ASUS TUF Gaming 1&2 A15 FA506II QM** — [EFI Download](https://github.com/ocboot/ASUS-TUF-AMD-Hackintosh-EFI/releases/download/latest/ASUS-TUF-Gaming-1-2-A15-FA506II-QM-EFI.7z) · [Details](https://ocboot.com/asus-tuf-a15-fa506ii-qm-efi/)
-- **ASUS TUF Gaming AMD FX505DD FX95DD** — [EFI Download](https://github.com/ocboot/ASUS-TUF-AMD-Hackintosh-EFI/releases/download/latest/ASUS-TUF-Gaming-AMD-FX505DD-FX95DD-EFI.7z) · [Details](https://ocboot.com/asus-tuf-amd-fx505dd-fx95dd-efi/)
+- **ASUS TUF Gaming 1&2 A15 FA506II QM** — [EFI Download](https://github.com/ocboot/ASUS-TUF-AMD-Hackintosh-EFI/releases/download/latest/ASUS-TUF-Gaming-1-2-A15-FA506II-QM-EFI.7z) · [Details](https://ocboot.com/asus-tuf-a15-fa506ii-qm-hackintosh-efi/)
+- **ASUS TUF Gaming AMD FX505DD FX95DD** — [EFI Download](https://github.com/ocboot/ASUS-TUF-AMD-Hackintosh-EFI/releases/download/latest/ASUS-TUF-Gaming-AMD-FX505DD-FX95DD-EFI.7z) · [Details](https://ocboot.com/asus-tuf-amd-fx505dd-fx95dd-hackintosh-efi/)
 
 ## Installation Guide
 
